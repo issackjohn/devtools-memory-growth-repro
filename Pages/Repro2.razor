@@ -1,0 +1,24 @@
+﻿@page "/repro2"
+@using BlazorWasm.Components
+@inherits ReproComponentBase
+
+<h1>Text Rendering Memory Usage Reproduction</h1>
+<p>
+    Repro 2: @textCount texts.
+    Navigating: @displaySwitching
+</p>
+
+<div class="mb-3">
+    <button @onclick="() => ToggleDisplaySwitching()">
+        Toggle navigation
+    </button>
+</div>
+
+@code {
+    private int textCount = 1250;
+    protected override void OnInitialized()
+    {
+        base.OnInitialized(textCount);
+        // Any other setup for Display 1
+    }
+}
