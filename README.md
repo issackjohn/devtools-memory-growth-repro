@@ -1,7 +1,7 @@
 # Purpose
 This application attemps to recreate the memory leak seen in the renderer when navigating between displays.
 
-The code is inspired by the product code, but simplified in most areas and exaggerated in amount of updates per seconds.
+The code is simplified in most areas and exaggerated in amount of updates per seconds.
 
 # Running the repro
 
